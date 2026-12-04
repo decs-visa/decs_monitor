@@ -1,2 +1,5 @@
-# decs_monitor
-A read-only DECS&lt;->VISA connection to allow system monitoring whilst a different controlling session is also connected.
+# DECS-MONITOR
+
+A read-only DECS<->VISA connection to allow system monitoring whilst a different controlling session is also connected.
+
+**TODO** - Complete README...
