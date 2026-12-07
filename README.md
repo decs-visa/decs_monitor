@@ -2,4 +2,6 @@
 
 A read-only DECS<->VISA connection to allow system monitoring whilst a different controlling session is also connected.
 
-**TODO** - Complete README...
+Please see _decsvisa [README](https://github.com/decs-visa/_decsvisa/blob/main/README.md) for information on setup.
+
+Write commands will not work via decs_monitor, for full system control use [_decsvisa](https://github.com/decs-visa/_decsvisa/tree/main)
